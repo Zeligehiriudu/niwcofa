@@ -1,0 +1,1 @@
+function showMessage() { alert("Welcome to NIWCOFA! Our products are coming soon."); }
